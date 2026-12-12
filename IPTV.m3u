@@ -1,0 +1,63 @@
+#EXTM3U
+
+# ===== TELEVISION EN VIVO =====
+#EXTINF:-1 group-title="Televisión en vivo",Az Cinema
+http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Azteca 7
+http://200.35.176.154:8000/play/a064/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Bandamax
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Bandamax
+https://streaming.onnethn.com/Bandamax/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Canal 5
+http://206.135.11.174:8010/play/a0fl/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Canal 5
+http://45.181.87.106/CANAL5HD/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Canal 5
+http://45.189.151.7:8000/play/a05s
+#EXTINF:-1 group-title="Televisión en vivo",Canal 5 XET-TDT
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Canal 13 Oaxaca
+https://stream-207963.castr.net/65313d270e749722b6474684/live_0bd65ed0dfbf11ee848c53d8a686e201/index.fmp4.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Claro Cinema
+http://45.171.64.30:6060/play/a039/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Claro Cinema
+http://158.172.217.18:8000/play/a00d/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Distrito Comedia
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Distrito Comedia
+http://45.5.57.58:8000/play/a07n/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Distrito Comedia
+http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Distrito Comedia
+http://190.61.47.54:8000/play/a028/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Distrito Comedia
+https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",FOX
+https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",FOX
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",FOX Central
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",FOX Central
+http://186.33.57.100:8000/play/a2om/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",National Geographic
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 group-title="Televisión en vivo",Telehit Musica
+http://190.61.55.34:2401/play/a06t/index.m3u8
+
+# ===== PELICULAS Y SERIES ON DEMAND =====
+#EXTINF:-1 group-title="Películas y series",Dibujos animados
+https://mametchikitty.github.io/Listas-IPTV/dibujos-animados.m3u
+#EXTINF:-1 group-title="Películas y series",Studio Ghibli Latino
+https://mametchikitty.github.io/Listas-IPTV/studio-ghibli-latino.m3u
+#EXTINF:-1 group-title="Películas y series",Super Mario Bros. La pelicula
+https://mametchikitty.github.io/Listas-IPTV/super-mario-bros-la-pelicula.m3u
+#EXTINF:-1 group-title="Películas y series",Animal Crossing La pelicula
+https://mametchikitty.github.io/Listas-IPTV/animal-crossing.m3u
+#EXTINF:-1 group-title="Películas y series",Un jefe en pañales
+https://mametchikitty.github.io/Listas-IPTV/jefe-en-pañales.m3u
